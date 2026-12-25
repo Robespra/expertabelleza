@@ -38,20 +38,20 @@ export default function Home() {
             <div className="text-center lg:text-left">
               <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6">
                 <span className="text-gray-900">Guías de compra</span>{" "}
-                <span className="text-[#2ba283] font-bold">2026</span>
+                <span className="text-[#2ba283] font-bold">2027</span>
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 Tus comparativas de belleza y bienestar con tests independientes, opiniones auténticas y recomendaciones de expertas.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <Link
-                  href="/comparativa-depiladoras-ipl-luz-pulsada-2026"
+                  href="/comparativa-depiladoras-ipl-luz-pulsada-2027"
                   className="bg-[#2ba283] text-white px-8 py-3 rounded-lg font-semibold hover:bg-[#238a6b] transition-colors"
                 >
                   Ver depiladoras de luz pulsada
                 </Link>
                 <Link
-                  href="/comparativa-hidropulsadores-dentales-2026"
+                  href="/comparativa-hidropulsadores-dentales-2027"
                   className="border border-[#2ba283] text-[#2ba283] px-8 py-3 rounded-lg font-semibold hover:bg-[#2ba283] hover:text-white transition-colors"
                 >
                   Descubrir hidropulsadores dentales
@@ -106,7 +106,7 @@ export default function Home() {
                 <div className="bg-[#2ba283]/5 rounded-lg p-6">
                   <div className="text-3xl font-bold text-[#2ba283] mb-2">1.500+</div>
                   <p className="text-gray-600 mb-4">Productos probados</p>
-                  <div className="text-sm text-gray-500">Actualización: agosto 2026</div>
+                  <div className="text-sm text-gray-500">Actualización: diciembre 2027</div>
                 </div>
               </div>
             </div>
@@ -165,104 +165,70 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            {/* Depiladoras IPL 2026 */}
+            {/* Depiladoras IPL 2027 */}
             <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border-2 border-yellow-400">
               <div className="relative h-64 overflow-hidden">
-                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_header2026.jpg" alt="Comparativa depiladoras de luz pulsada IPL 2026" />
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_header2027.jpg" alt="Comparativa depiladoras de luz pulsada IPL 2027" />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute top-4 left-4">
-                  <span className="bg-yellow-500 text-black px-3 py-2 rounded-full text-sm font-bold">NUEVO 2026</span>
+                  <span className="bg-yellow-500 text-black px-3 py-2 rounded-full text-sm font-bold">NUEVO 2027</span>
                 </div>
                 <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white mb-2">Depiladoras de Luz Pulsada IPL 2026</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">Depiladoras de Luz Pulsada IPL 2027</h3>
                   <div className="flex items-center text-white/90 text-sm">
-                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 5</span>
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 7</span>
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Actualizado</span>
-                    <span className="bg-white/20 px-2 py-1 rounded">2026</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">2027</span>
                   </div>
                 </div>
               </div>
               <div className="p-8 flex flex-col min-h-[400px]">
                 <div className="flex items-center mb-4">
                   <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
-                  <span className="text-sm text-gray-500">Guía 2026</span>
+                  <span className="text-sm text-gray-500">Guía 2027</span>
                 </div>
-                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Nueva edición 2026 con las últimas innovaciones en depilación de luz pulsada IPL. Reducción duradera del vello corporal en casa desde 79€.</p>
+                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Nueva edición 2027 con las últimas innovaciones en depilación de luz pulsada IPL. Reducción duradera del vello corporal en casa desde 79€.</p>
                 <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
-                  <div className="text-center"><div className="text-[#2ba283] font-semibold">2026</div><div className="text-gray-500">Edición</div></div>
+                  <div className="text-center"><div className="text-[#2ba283] font-semibold">2027</div><div className="text-gray-500">Edición</div></div>
                   <div className="text-center"><div className="text-[#2ba283] font-semibold">Desde 79€</div><div className="text-gray-500">Precio</div></div>
                   <div className="text-center"><div className="text-[#2ba283] font-semibold">✓</div><div className="text-gray-500">Disponible</div></div>
                 </div>
-                <Link href="/comparativa-depiladoras-ipl-luz-pulsada-2026" className="block w-full bg-yellow-500 text-black text-center py-4 rounded-xl font-bold hover:bg-yellow-600 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
-                  Ver la guía 2026 →
+                <Link href="/comparativa-depiladoras-ipl-luz-pulsada-2027" className="block w-full bg-yellow-500 text-black text-center py-4 rounded-xl font-bold hover:bg-yellow-600 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                  Ver la guía 2027 →
                 </Link>
               </div>
             </article>
 
-            {/* Hidropulsadores Dentales 2026 */}
+            {/* Hidropulsadores Dentales 2027 */}
             <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border-2 border-cyan-400">
               <div className="relative h-64 overflow-hidden">
-                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/JetDentaireComparison-main.jpg" alt="Comparativa hidropulsadores dentales 2026" />
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/JetDentaireComparison-main.jpg" alt="Comparativa hidropulsadores dentales 2027" />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute top-4 left-4">
-                  <span className="bg-cyan-500 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2026</span>
+                  <span className="bg-cyan-500 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2027</span>
                 </div>
                 <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white mb-2">Hidropulsadores Dentales 2026</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">Hidropulsadores Dentales 2027</h3>
                   <div className="flex items-center text-white/90 text-sm">
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 5</span>
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Actualizado</span>
-                    <span className="bg-white/20 px-2 py-1 rounded">2026</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">2027</span>
                   </div>
                 </div>
               </div>
               <div className="p-8 flex flex-col min-h-[400px]">
                 <div className="flex items-center mb-4">
                   <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
-                  <span className="text-sm text-gray-500">Guía 2026</span>
+                  <span className="text-sm text-gray-500">Guía 2027</span>
                 </div>
-                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Nueva edición 2026 con los últimos hidropulsadores dentales. Higiene bucodental óptima en casa desde 49€ con el LyraX Pro.</p>
+                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Nueva edición 2027 con los últimos hidropulsadores dentales. Higiene bucodental óptima en casa desde 49€ con el LyraX Pro.</p>
                 <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
-                  <div className="text-center"><div className="text-blue-600 font-semibold">2026</div><div className="text-gray-500">Edición</div></div>
+                  <div className="text-center"><div className="text-blue-600 font-semibold">2027</div><div className="text-gray-500">Edición</div></div>
                   <div className="text-center"><div className="text-blue-600 font-semibold">Desde 49€</div><div className="text-gray-500">Precio</div></div>
                   <div className="text-center"><div className="text-blue-600 font-semibold">✓</div><div className="text-gray-500">Disponible</div></div>
                 </div>
-                <Link href="/comparativa-hidropulsadores-dentales-2026" className="block w-full bg-cyan-500 text-white text-center py-4 rounded-xl font-bold hover:bg-cyan-600 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
-                  Ver la guía 2026 →
-                </Link>
-              </div>
-            </article>
-
-            {/* Mascarillas LED 2026 */}
-            <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border-2 border-purple-400">
-              <div className="relative h-64 overflow-hidden">
-                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/ledMask.png" alt="Comparativa mascarillas LED fototerapia 2026" />
-                <div className="absolute inset-0 bg-black/40" />
-                <div className="absolute top-4 left-4">
-                  <span className="bg-purple-500 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2026</span>
-                </div>
-                <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white mb-2">Mascarillas LED 2026</h3>
-                  <div className="flex items-center text-white/90 text-sm">
-                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Próximamente</span>
-                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Actualizado</span>
-                    <span className="bg-white/20 px-2 py-1 rounded">2026</span>
-                  </div>
-                </div>
-              </div>
-              <div className="p-8 flex flex-col min-h-[400px]">
-                <div className="flex items-center mb-4">
-                  <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
-                  <span className="text-sm text-gray-500">Guía 2026</span>
-                </div>
-                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Nueva edición 2026 de las mejores mascarillas LED de fototerapia. Cuidado antiedad y tratamiento del acné probados científicamente.</p>
-                <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
-                  <div className="text-center"><div className="text-purple-600 font-semibold">2026</div><div className="text-gray-500">Edición</div></div>
-                  <div className="text-center"><div className="text-purple-600 font-semibold">Nuevo</div><div className="text-gray-500">Contenido</div></div>
-                  <div className="text-center"><div className="text-purple-600 font-semibold">✓</div><div className="text-gray-500">Disponible</div></div>
-                </div>
-                <Link href="/mascarilla-led-facial-2026" className="block w-full bg-purple-500 text-white text-center py-4 rounded-xl font-bold hover:bg-purple-600 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
-                  Ver la guía 2026 →
+                <Link href="/comparativa-hidropulsadores-dentales-2027" className="block w-full bg-cyan-500 text-white text-center py-4 rounded-xl font-bold hover:bg-cyan-600 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                  Ver la guía 2027 →
                 </Link>
               </div>
             </article>
@@ -270,24 +236,24 @@ export default function Home() {
             {/* Depiladora IPL Zafiro */}
             <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border-2 border-green-400">
               <div className="relative h-64 overflow-hidden">
-                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_header2026.jpg" alt="Comparativa depiladoras de luz pulsada IPL zafiro 2026" />
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_header2027.jpg" alt="Comparativa depiladoras de luz pulsada IPL zafiro 2027" />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute top-4 left-4">
-                  <span className="bg-green-600 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2026</span>
+                  <span className="bg-green-600 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2027</span>
                 </div>
                 <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white mb-2">Depiladoras de Luz Pulsada IPL Zafiro 2026</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">Depiladoras de Luz Pulsada IPL Zafiro 2027</h3>
                   <div className="flex items-center text-white/90 text-sm">
-                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 5</span>
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 7</span>
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Actualizado</span>
-                    <span className="bg-white/20 px-2 py-1 rounded">2026</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">2027</span>
                   </div>
                 </div>
               </div>
               <div className="p-8 flex flex-col min-h-[400px]">
                 <div className="flex items-center mb-4">
                   <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
-                  <span className="text-sm text-gray-500">Guía 2026</span>
+                  <span className="text-sm text-gray-500">Guía 2027</span>
                 </div>
                 <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Comparativa de depiladoras de luz pulsada IPL con tecnología de enfriamiento por zafiro, con las molestias reducidas a la mitad. ¿Qué aparato elegir para la mejor relación calidad/precio?</p>
                 <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
@@ -295,7 +261,7 @@ export default function Home() {
                   <div className="text-center"><div className="text-green-600 font-semibold">139€</div><div className="text-gray-500">Desde</div></div>
                   <div className="text-center"><div className="text-green-600 font-semibold">✓</div><div className="text-gray-500">Disponible</div></div>
                 </div>
-                <Link href="/depiladora-ipl-zafiro-2026" className="block w-full bg-green-600 text-white text-center py-4 rounded-xl font-bold hover:bg-green-700 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                <Link href="/depiladora-ipl-zafiro-2027" className="block w-full bg-green-600 text-white text-center py-4 rounded-xl font-bold hover:bg-green-700 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
                   Ver la guía zafiro →
                 </Link>
               </div>
@@ -304,24 +270,24 @@ export default function Home() {
             {/* Depiladora IPL Hombre */}
             <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border-2 border-blue-500">
               <div className="relative h-64 overflow-hidden">
-                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_men_header2026.jpg" alt="Comparativa depiladoras de luz pulsada IPL hombre 2026" />
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_men_header2027.jpg" alt="Comparativa depiladoras de luz pulsada IPL hombre 2027" />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute top-4 left-4">
-                  <span className="bg-blue-600 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2026</span>
+                  <span className="bg-blue-600 text-white px-3 py-2 rounded-full text-sm font-bold">NUEVO 2027</span>
                 </div>
                 <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white mb-2">Depiladora de Luz Pulsada IPL Hombre 2026</h3>
+                  <h3 className="text-2xl font-bold text-white mb-2">Depiladora de Luz Pulsada IPL Hombre 2027</h3>
                   <div className="flex items-center text-white/90 text-sm">
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 5</span>
                     <span className="bg-white/20 px-2 py-1 rounded mr-2">Actualizado</span>
-                    <span className="bg-white/20 px-2 py-1 rounded">2026</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">2027</span>
                   </div>
                 </div>
               </div>
               <div className="p-8 flex flex-col min-h-[400px]">
                 <div className="flex items-center mb-4">
                   <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
-                  <span className="text-sm text-gray-500">Guía 2026</span>
+                  <span className="text-sm text-gray-500">Guía 2027</span>
                 </div>
                 <p className="text-gray-600 mb-6 leading-relaxed flex-grow">Pecho, espalda, piernas, contorno de barba: comparativa de las mejores depiladoras de luz pulsada IPL para hombre. Dos recomendaciones según tu presupuesto.</p>
                 <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
@@ -329,8 +295,76 @@ export default function Home() {
                   <div className="text-center"><div className="text-blue-600 font-semibold">79€</div><div className="text-gray-500">Desde</div></div>
                   <div className="text-center"><div className="text-blue-600 font-semibold">✓</div><div className="text-gray-500">Disponible</div></div>
                 </div>
-                <Link href="/depiladora-ipl-hombre-2026" className="block w-full bg-blue-600 text-white text-center py-4 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                <Link href="/depiladora-ipl-hombre-2027" className="block w-full bg-blue-600 text-white text-center py-4 rounded-xl font-bold hover:bg-blue-700 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
                   Ver la guía hombre →
+                </Link>
+              </div>
+            </article>
+
+            {/* Depiladoras IPL 2026 (edición anterior) */}
+            <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border border-gray-100">
+              <div className="relative h-64 overflow-hidden">
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/comparatif_epilateurs_header2026.jpg" alt="Comparativa depiladoras de luz pulsada IPL 2026" />
+                <div className="absolute inset-0 bg-black/40" />
+                <div className="absolute top-4 left-4">
+                  <span className="bg-gray-700 text-white px-3 py-2 rounded-full text-sm font-semibold">Guía 2026</span>
+                </div>
+                <div className="absolute bottom-6 left-6 right-6">
+                  <h3 className="text-2xl font-bold text-white mb-2">Depiladoras de Luz Pulsada IPL 2026</h3>
+                  <div className="flex items-center text-white/90 text-sm">
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 7</span>
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Edición anterior</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">Archivada</span>
+                  </div>
+                </div>
+              </div>
+              <div className="p-8 flex flex-col min-h-[400px]">
+                <div className="flex items-center mb-4">
+                  <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
+                  <span className="text-sm text-gray-500">4,9/5 (3.912 opiniones)</span>
+                </div>
+                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">La edición 2026 de nuestra comparativa de depiladoras de luz pulsada IPL, conservada para consulta. Para la última actualización, ve a la guía 2027.</p>
+                <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
+                  <div className="text-center"><div className="text-gray-600 font-semibold">Desde 79€</div><div className="text-gray-500">Precio mín.</div></div>
+                  <div className="text-center"><div className="text-gray-600 font-semibold">2 semanas</div><div className="text-gray-500">Primeros resultados</div></div>
+                  <div className="text-center"><div className="text-gray-600 font-semibold">100%</div><div className="text-gray-500">Probadas</div></div>
+                </div>
+                <Link href="/comparativa-depiladoras-ipl-luz-pulsada-2026" className="block w-full bg-gray-700 text-white text-center py-4 rounded-xl font-semibold hover:bg-gray-800 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                  Ver la edición 2026 →
+                </Link>
+              </div>
+            </article>
+
+            {/* Hidropulsadores Dentales 2026 (edición anterior) */}
+            <article className="group bg-white rounded-2xl shadow-sm transition-all duration-500 overflow-hidden border border-gray-100">
+              <div className="relative h-64 overflow-hidden">
+                <Image fill className="object-cover group-hover:scale-110 transition-transform duration-500" src="/images/JetDentaireComparison-main.jpg" alt="Comparativa hidropulsadores dentales 2026" />
+                <div className="absolute inset-0 bg-black/40" />
+                <div className="absolute top-4 left-4">
+                  <span className="bg-gray-700 text-white px-3 py-2 rounded-full text-sm font-semibold">Guía 2026</span>
+                </div>
+                <div className="absolute bottom-6 left-6 right-6">
+                  <h3 className="text-2xl font-bold text-white mb-2">Hidropulsadores Dentales 2026</h3>
+                  <div className="flex items-center text-white/90 text-sm">
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Top 5</span>
+                    <span className="bg-white/20 px-2 py-1 rounded mr-2">Edición anterior</span>
+                    <span className="bg-white/20 px-2 py-1 rounded">Archivada</span>
+                  </div>
+                </div>
+              </div>
+              <div className="p-8 flex flex-col min-h-[400px]">
+                <div className="flex items-center mb-4">
+                  <div className="flex text-yellow-400 mr-2">{"★★★★★".split("").map((s, i) => <span key={i} className="text-lg">{s}</span>)}</div>
+                  <span className="text-sm text-gray-500">4,9/5 (3.685 valoraciones)</span>
+                </div>
+                <p className="text-gray-600 mb-6 leading-relaxed flex-grow">La edición 2026 de nuestra comparativa de hidropulsadores dentales, conservada para consulta. Para la última actualización, ve a la guía 2027.</p>
+                <div className="grid grid-cols-3 gap-4 mb-6 text-sm">
+                  <div className="text-center"><div className="text-gray-600 font-semibold">Desde 49€</div><div className="text-gray-500">Precio mín.</div></div>
+                  <div className="text-center"><div className="text-gray-600 font-semibold">Inmediato</div><div className="text-gray-500">Resultados</div></div>
+                  <div className="text-center"><div className="text-gray-600 font-semibold">✓</div><div className="text-gray-500">Dentistas</div></div>
+                </div>
+                <Link href="/comparativa-hidropulsadores-dentales-2026" className="block w-full bg-gray-700 text-white text-center py-4 rounded-xl font-semibold hover:bg-gray-800 transition-all duration-300 transform hover:-translate-y-1 mt-auto">
+                  Ver la edición 2026 →
                 </Link>
               </div>
             </article>
@@ -557,12 +591,14 @@ export default function Home() {
             <div>
               <h4 className="font-semibold text-white mb-4">Nuestras guías</h4>
               <ul className="space-y-2">
-                <li><Link href="/comparativa-depiladoras-ipl-luz-pulsada-2025" className="hover:text-[#2ba283] transition-colors">Depiladoras de Luz Pulsada 2025</Link></li>
-                <li><Link href="/comparativa-depiladoras-ipl-luz-pulsada-2026" className="hover:text-yellow-400 transition-colors">Depiladoras de Luz Pulsada 2026</Link></li>
-                <li><Link href="/comparativa-hidropulsadores-dentales-2025" className="hover:text-[#2ba283] transition-colors">Hidropulsadores dentales 2025</Link></li>
-                <li><Link href="/comparativa-hidropulsadores-dentales-2026" className="hover:text-cyan-400 transition-colors">Hidropulsadores dentales 2026</Link></li>
-                <li><Link href="/depiladora-ipl-zafiro-2026" className="hover:text-green-400 transition-colors">Depiladoras de Luz Pulsada Zafiro 2026</Link></li>
-                <li><Link href="/depiladora-ipl-hombre-2026" className="hover:text-blue-400 transition-colors">Depiladora de Luz Pulsada Hombre 2026</Link></li>
+                <li><Link href="/comparativa-depiladoras-ipl-luz-pulsada-2027" className="hover:text-yellow-400 transition-colors">Depiladoras de Luz Pulsada 2027</Link></li>
+                <li><Link href="/comparativa-hidropulsadores-dentales-2027" className="hover:text-cyan-400 transition-colors">Hidropulsadores dentales 2027</Link></li>
+                <li><Link href="/depiladora-ipl-zafiro-2027" className="hover:text-green-400 transition-colors">Depiladoras de Luz Pulsada Zafiro 2027</Link></li>
+                <li><Link href="/depiladora-ipl-hombre-2027" className="hover:text-blue-400 transition-colors">Depiladora de Luz Pulsada Hombre 2027</Link></li>
+                <li><Link href="/comparativa-depiladoras-ipl-luz-pulsada-2026" className="hover:text-gray-400 transition-colors text-gray-500">Depiladoras de Luz Pulsada 2026 (archivo)</Link></li>
+                <li><Link href="/comparativa-hidropulsadores-dentales-2026" className="hover:text-gray-400 transition-colors text-gray-500">Hidropulsadores dentales 2026 (archivo)</Link></li>
+                <li><Link href="/comparativa-depiladoras-ipl-luz-pulsada-2025" className="hover:text-gray-400 transition-colors text-gray-500">Depiladoras de Luz Pulsada 2025 (archivo)</Link></li>
+                <li><Link href="/comparativa-hidropulsadores-dentales-2025" className="hover:text-gray-400 transition-colors text-gray-500">Hidropulsadores dentales 2025 (archivo)</Link></li>
               </ul>
             </div>
             <div>
@@ -587,8 +623,8 @@ export default function Home() {
           </div>
           <div className="border-t border-gray-800 pt-8">
             <div className="flex flex-col md:flex-row justify-between items-center">
-              <p className="text-gray-400 text-sm mb-4 md:mb-0">© 2026 expertabelleza.es - Todos los derechos reservados</p>
-              <div className="text-gray-400 text-sm">Actualización: agosto 2026</div>
+              <p className="text-gray-400 text-sm mb-4 md:mb-0">© 2027 expertabelleza.es - Todos los derechos reservados</p>
+              <div className="text-gray-400 text-sm">Actualización: diciembre 2027</div>
             </div>
             <div className="mt-6 text-xs text-gray-500 leading-relaxed">
               <p>*Aviso legal: Estas declaraciones no han sido evaluadas por las autoridades sanitarias. Estos productos no están destinados a tratar, curar o prevenir ninguna enfermedad. Los resultados pueden variar y no están garantizados. Consulta siempre a un profesional de la salud cualificado para cualquier cuestión relacionada con tu estado de salud.</p>

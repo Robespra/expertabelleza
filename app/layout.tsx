@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/comparatif_epilateurs_header2026.jpg",
+        url: "/images/comparatif_epilateurs_header2027.jpg",
         width: 1200,
         height: 600,
         alt: "ExpertaBelleza - Comparativas de depiladoras y aparatos de belleza"
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "ExpertaBelleza - Comparativas de depiladoras, hidropulsadores y más",
     description: "ExpertaBelleza: comparativas independientes y opiniones auténticas sobre depiladoras de luz pulsada IPL, hidropulsadores dentales y otros aparatos de belleza y bienestar.",
-    images: ["/images/comparatif_epilateurs_header2026.jpg"]
+    images: ["/images/comparatif_epilateurs_header2027.jpg"]
   }
  };
 
